@@ -17,14 +17,14 @@
 
 ---
 
-## 🚀 What I’m working on
+## What I’m working on
 - Building end-to-end **data science projects** with real-world datasets.  
 - Exploring **machine learning applications** in business and social contexts.  
 - Expanding my knowledge in **AI and cloud platforms**.  
 
 ---
 
-## 📂 Featured Projects
+## Featured Projects
 - 🛒 **Black Friday Sales Analysis** – Exploratory data analysis & predictive modeling.  
 - 📊 **Statistical Inference Notebook** – Practical applications of hypothesis testing.  
 - 🎸 **Wordle in Python (Spanish version)** – A fun terminal game with dictionary validation.  
@@ -40,5 +40,5 @@
 
 ---
 
-✨ *Always learning. Always building. Always sharing knowledge.*  
+*Always learning. Always building. Always sharing knowledge.*  
 
