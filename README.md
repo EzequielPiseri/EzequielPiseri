@@ -7,7 +7,7 @@
 
 ---
 
-## 🔧 Skills & Tools
+## Skills & Tools
 
 - **Languages**: Python, R, SQL, Flutter  
 - **Data Science**: Machine Learning, Statistical Modeling, Data Visualization, Feature Engineering  
@@ -25,15 +25,15 @@
 ---
 
 ## Featured Projects
-- 🛒 **Black Friday Sales Analysis** – Exploratory data analysis & predictive modeling.  
-- 📊 **Statistical Inference Notebook** – Practical applications of hypothesis testing.  
-- 🎸 **Wordle in Python (Spanish version)** – A fun terminal game with dictionary validation.  
+- **Black Friday Sales Analysis** – Exploratory data analysis & predictive modeling.  
+- **Statistical Inference Notebook** – Practical applications of hypothesis testing.  
+- **Wordle in Python (Spanish version)** – A fun terminal game with dictionary validation.  
 
 👉 Check out more in my [repositories](https://github.com/EzequielPiseri?tab=repositories).  
 
 ---
 
-## 📫 How to reach me
+## How to reach me
 - ✉️ Email: ezequielpiseri@gmail.com  
 - 💼 LinkedIn: [linkedin.com/in/EzequielPiseri](https://www.linkedin.com/in/ezequiel-piseri-6525022b0/)  
 - 🐙 GitHub: [github.com/EzequielPiseri](https://github.com/EzequielPiseri)  
